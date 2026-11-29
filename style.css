@@ -1,0 +1,192 @@
+
+/* AQUACROP - TEAM NEXORA */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f5ee;
+  color: #26372b;
+  line-height: 1.6;
+}
+
+/* HEADER */
+
+.topbar {
+  background: #174d32;
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.team {
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+  background: linear-gradient(120deg, #175b38, #3b9560);
+  color: white;
+  padding: 40px;
+  border-radius: 18px;
+  margin-bottom: 35px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.welcome h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.connection {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.dot {
+  display: inline-block;
+  height: 9px;
+  width: 9px;
+  background: #f4c542;
+  border-radius: 50%;
+  margin-right: 7px;
+}
+
+/* SECTIONS */
+
+.section {
+  margin-bottom: 35px;
+}
+
+.section h2 {
+  font-size: 22px;
+  margin-bottom: 18px;
+  color: #174d32;
+}
+
+/* SENSOR CARDS */
+
+.sensor-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.sensor-card {
+  background: white;
+  padding: 24px 18px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  border-bottom: 4px solid #42a36a;
+}
+
+.sensor-icon {
+  font-size: 28px;
+}
+
+.sensor-card p {
+  margin-top: 12px;
+  color: #68776b;
+  font-size: 14px;
+}
+
+.sensor-card h3 {
+  font-size: 30px;
+  color: #17633c;
+  margin: 8px 0;
+}
+
+.sensor-card small {
+  color: #829087;
+}
+
+/* STATUS */
+
+.status-card,
+.recommendation-card,
+.info-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.status-card h3 {
+  color: #b7791f;
+  margin-bottom: 8px;
+}
+
+.recommendation-card h3 {
+  color: #17633c;
+  margin-bottom: 10px;
+}
+
+.info-card p {
+  margin: 8px 0;
+}
+
+/* FOOTER */
+
+footer {
+  background: #174d32;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  font-size: 13px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 850px) {
+  .sensor-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .sensor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome {
+    padding: 25px;
+  }
+
+  .welcome h1 {
+    font-size: 25px;
+  }
+
+  .topbar {
+    padding: 15px;
+  }
+
+  .brand {
+    font-size: 21px;
+  }
+  }
