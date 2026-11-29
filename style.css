@@ -268,4 +268,7 @@ footer {
   margin-top: 25px;
   color: #829087;
 }
-
+/* Respect hidden sections */
+[hidden] {
+  display: none !important;
+}
