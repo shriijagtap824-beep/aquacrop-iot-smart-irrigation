@@ -20,6 +20,15 @@ import {
 // KEEP YOUR EXISTING FIREBASE CONFIGURATION HERE
 
 const firebaseConfig = {
+  apiKey: "AIzaSyDoR-PCoSy67RvJaUw3a9unnDo4D25bpic",
+  authDomain: "aquacrop-nexora.firebaseapp.com",
+  databaseURL: "https://aquacrop-nexora-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "aquacrop-nexora",
+  storageBucket: "aquacrop-nexora.firebasestorage.app",
+  messagingSenderId: "600970094957",
+  appId: "1:600970094957:web:d1210e0152f4c388071264"
+};
+
   // Paste your existing seven Firebase configuration fields here
 };
 
