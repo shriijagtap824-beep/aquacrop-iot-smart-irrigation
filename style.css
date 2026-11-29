@@ -190,3 +190,82 @@ footer {
     font-size: 21px;
   }
   }
+
+/* AQUACROP LOGIN PAGE */
+
+.login-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #eaf4e9;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 400px;
+  padding: 35px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.10);
+  text-align: center;
+}
+
+.login-box h1 {
+  color: #17633c;
+  margin-bottom: 8px;
+}
+
+.login-box p {
+  color: #718078;
+  margin-bottom: 22px;
+}
+
+.login-box form {
+  text-align: left;
+}
+
+.login-box label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: bold;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccd9cf;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 22px;
+  border: none;
+  border-radius: 8px;
+  background: #17633c;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-box button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+#loginError {
+  color: #c62828;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.login-box small {
+  display: block;
+  margin-top: 25px;
+  color: #829087;
+}
+
