@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AquaCrop | Smart Irrigation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <div class="brand">🌱 AquaCrop</div>
+    <div class="team">TEAM NEXORA</div>
+  </header>
+
+  <main class="container">
+
+    <section class="welcome">
+      <p class="eyebrow">SMART AGRICULTURE PLATFORM</p>
+      <h1>Water Quality Dashboard</h1>
+      <p>Monitor irrigation water and make informed crop decisions.</p>
+      <div class="connection">
+        <span class="dot"></span>
+        Demo mode – Sensors not connected
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Water Quality Parameters</h2>
+
+      <div class="sensor-grid">
+
+        <div class="sensor-card">
+          <span class="sensor-icon">🧪</span>
+          <p>pH Level</p>
+          <h3 id="ph">--</h3>
+          <small>Acidity / Alkalinity</small>
+        </div>
+
+        <div class="sensor-card">
+          <span class="sensor-icon">⚡</span>
+          <p>Electrical Conductivity</p>
+          <h3 id="ec">--</h3>
+          <small>EC (mS/cm)</small>
+        </div>
+
+        <div class="sensor-card">
+          <span class="sensor-icon">💧</span>
+          <p>Total Dissolved Solids</p>
+          <h3 id="tds">--</h3>
+          <small>TDS (ppm)</small>
+        </div>
+
+        <div class="sensor-card">
+          <span class="sensor-icon">🌊</span>
+          <p>Turbidity</p>
+          <h3 id="turbidity">--</h3>
+          <small>Turbidity (NTU)</small>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Water Quality Assessment</h2>
+      <div class="status-card">
+        <h3 id="waterStatus">Waiting for readings</h3>
+        <p id="waterMessage">
+          Connect your sensors to assess irrigation water quality.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Crop Recommendations</h2>
+      <div class="recommendation-card">
+        <h3>🌾 Crop Suitability</h3>
+        <p id="cropMessage">
+          Crop recommendations will appear after validated
+          water-quality measurements are available.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>System Information</h2>
+      <div class="info-card">
+        <p>Controller: <strong>ESP32 DevKit V1</strong></p>
+        <p>Project: <strong>AquaCrop</strong></p>
+        <p>Developed by: <strong>Team NEXORA</strong></p>
+        <p>Database: <strong>Firebase Realtime Database</strong></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 AquaCrop | Team NEXORA</p>
+    <p>Smart Irrigation Water Quality Monitoring System</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+          </html>
+          
