@@ -19,13 +19,13 @@ import {
 // configuration from Firebase Console.
 
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_AUTH_DOMAIN",
-  databaseURL: "YOUR_DATABASE_URL",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_STORAGE_BUCKET",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyDoR-PCoSy67RvJaUw3a9unnDo4D25bpic",
+  authDomain: "aquacrop-nexora.firebaseapp.com",
+  databaseURL: "https://aquacrop-nexora-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "aquacrop-nexora",
+  storageBucket: "https://aquacrop-nexora.firebasestorage.app",
+  messagingSenderId: "600970094957",
+  appId: "1:600970094957:web:d1210e0152f4c388071264"
 };
 
 // 2. CONNECT TO FIREBASE
